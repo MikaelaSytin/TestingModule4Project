@@ -13,7 +13,6 @@ body { padding-top: 20px; }
 
 <body>
 
-<!-- Background Music -->
 <audio controls autoplay loop>
   <source src="bg-music-1.mp3" type="audio/mpeg">
 </audio>
@@ -21,15 +20,12 @@ body { padding-top: 20px; }
 <div class="container-fluid">
   <div class="row">
 
-    <!-- LEFT PANEL -->
     <div class="col-md-3 left-panel">
       <h5>Wine Categories</h5>
       <ul class="nav flex-column">
         <li class="nav-item"><a class="nav-link" href="#">French Wines</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Italian Wines</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Spanish Wines</a></li>
-
-        <!-- Added 5 More -->
         <li class="nav-item"><a class="nav-link" href="#">Chilean Wines</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Argentinian Wines</a></li>
         <li class="nav-item"><a class="nav-link" href="#">California Wines</a></li>
@@ -38,7 +34,6 @@ body { padding-top: 20px; }
       </ul>
     </div>
 
-    <!-- MAIN CONTENT -->
     <div class="col-md-9">
       <h3>Wine List</h3>
 
@@ -55,176 +50,47 @@ body { padding-top: 20px; }
 
         <tbody>
 
-          <!-- Original Wines (Now Clickable) -->
-          <tr>
-            <td><a href="details.html">La Vieille Ferme Rouge</a></td>
-            <td>2018</td>
-            <td>Famille Perrin</td>
-            <td>PHP 420.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=lavieille">La Vieille Ferme Rouge</a></td><td>2018</td><td>Famille Perrin</td><td>PHP 420.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Robertson Chenin Blanc</a></td>
-            <td>2019</td>
-            <td>KWV</td>
-            <td>PHP 380.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=robertson">Robertson Chenin Blanc</a></td><td>2019</td><td>KWV</td><td>PHP 380.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Antinori Peppoli Chianti</a></td>
-            <td>2017</td>
-            <td>Marchesi Antinori</td>
-            <td>PHP 1200.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=antinori">Antinori Peppoli Chianti</a></td><td>2017</td><td>Marchesi Antinori</td><td>PHP 1200.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Castillo de Molina Reserva</a></td>
-            <td>2018</td>
-            <td>Concha y Toro</td>
-            <td>PHP 740.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=castillo">Castillo de Molina Reserva</a></td><td>2018</td><td>Concha y Toro</td><td>PHP 740.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Villa Maria Sauvignon Blanc</a></td>
-            <td>2020</td>
-            <td>Villa Maria</td>
-            <td>PHP 980.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=villamaria">Villa Maria Sauvignon Blanc</a></td><td>2020</td><td>Villa Maria</td><td>PHP 980.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Concha y Toro Frontera</a></td>
-            <td>2019</td>
-            <td>Concha y Toro</td>
-            <td>PHP 450.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=frontera">Concha y Toro Frontera</a></td><td>2019</td><td>Concha y Toro</td><td>PHP 450.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <!-- 15 NEW WINES -->
+<tr><td><a href="details.html?wine=yellowtail">Yellow Tail Shiraz</a></td><td>2019</td><td>Casella Family Brands</td><td>PHP 520.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Yellow Tail Shiraz</a></td>
-            <td>2019</td>
-            <td>Casella Family Brands</td>
-            <td>PHP 520.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=barefoot">Barefoot Moscato</a></td><td>2020</td><td>Barefoot Cellars</td><td>PHP 480.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Barefoot Moscato</a></td>
-            <td>2020</td>
-            <td>Barefoot Cellars</td>
-            <td>PHP 480.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=jacobs">Jacob’s Creek Chardonnay</a></td><td>2018</td><td>Pernod Ricard</td><td>PHP 610.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Jacob’s Creek Chardonnay</a></td>
-            <td>2018</td>
-            <td>Pernod Ricard</td>
-            <td>PHP 610.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=gatonegro">Gato Negro Cabernet Sauvignon</a></td><td>2019</td><td>San Pedro</td><td>PHP 560.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Gato Negro Cabernet Sauvignon</a></td>
-            <td>2019</td>
-            <td>San Pedro</td>
-            <td>PHP 560.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=santacarolina">Santa Carolina Reserva Merlot</a></td><td>2017</td><td>Santa Carolina</td><td>PHP 690.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Santa Carolina Reserva Merlot</a></td>
-            <td>2017</td>
-            <td>Santa Carolina</td>
-            <td>PHP 690.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=campoviejo">Campo Viejo Tempranillo</a></td><td>2018</td><td>Campo Viejo</td><td>PHP 720.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Campo Viejo Tempranillo</a></td>
-            <td>2018</td>
-            <td>Campo Viejo</td>
-            <td>PHP 720.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=marques">Marqués de Cáceres Crianza</a></td><td>2016</td><td>Marqués de Cáceres</td><td>PHP 1050.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Marqués de Cáceres Crianza</a></td>
-            <td>2016</td>
-            <td>Marqués de Cáceres</td>
-            <td>PHP 1050.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=penfolds">Penfolds Koonunga Hill Shiraz</a></td><td>2018</td><td>Penfolds</td><td>PHP 980.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Penfolds Koonunga Hill Shiraz</a></td>
-            <td>2018</td>
-            <td>Penfolds</td>
-            <td>PHP 980.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=mondavi">Robert Mondavi Private Selection Merlot</a></td><td>2019</td><td>Robert Mondavi</td><td>PHP 1150.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Robert Mondavi Private Selection Merlot</a></td>
-            <td>2019</td>
-            <td>Robert Mondavi</td>
-            <td>PHP 1150.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=beringer">Beringer Founders’ Estate Pinot Noir</a></td><td>2018</td><td>Beringer</td><td>PHP 1090.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Beringer Founders’ Estate Pinot Noir</a></td>
-            <td>2018</td>
-            <td>Beringer</td>
-            <td>PHP 1090.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=kimcrawford">Kim Crawford Sauvignon Blanc</a></td><td>2020</td><td>Kim Crawford</td><td>PHP 1250.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Kim Crawford Sauvignon Blanc</a></td>
-            <td>2020</td>
-            <td>Kim Crawford</td>
-            <td>PHP 1250.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=oysterbay">Oyster Bay Sauvignon Blanc</a></td><td>2020</td><td>Oyster Bay</td><td>PHP 1200.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Oyster Bay Sauvignon Blanc</a></td>
-            <td>2020</td>
-            <td>Oyster Bay</td>
-            <td>PHP 1200.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=riesling">Château Ste. Michelle Riesling</a></td><td>2019</td><td>Chateau Ste. Michelle</td><td>PHP 890.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Château Ste. Michelle Riesling</a></td>
-            <td>2019</td>
-            <td>Chateau Ste. Michelle</td>
-            <td>PHP 890.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=martini">Martini Asti Sparkling</a></td><td>NV</td><td>Martini & Rossi</td><td>PHP 760.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
-          <tr>
-            <td><a href="details.html">Martini Asti Sparkling</a></td>
-            <td>NV</td>
-            <td>Martini & Rossi</td>
-            <td>PHP 760.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
-
-          <tr>
-            <td><a href="details.html">Vat 69 (Special Edition)</a></td>
-            <td>NV</td>
-            <td>William Sanderson & Son</td>
-            <td>PHP 950.00</td>
-            <td><button class="btn btn-secondary btn-sm">BUY</button></td>
-          </tr>
+<tr><td><a href="details.html?wine=vat69">Vat 69 (Special Edition)</a></td><td>NV</td><td>William Sanderson & Son</td><td>PHP 950.00</td><td><button class="btn btn-secondary btn-sm">BUY</button></td></tr>
 
         </tbody>
       </table>
